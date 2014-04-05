@@ -28,3 +28,5 @@ project/user.sbt
 /refs.txt
 
 compiled/
+config.bat
+node_modules
